@@ -472,7 +472,6 @@ Fase dibatasi syarat lulus, bukan tanggal. Ukuran relatif: S kecil, M sedang, L 
 
 | Pertanyaan | Usulan awal | Diputuskan sebelum |
 |---|---|---|
-| Seberapa nyaman Anda dengan Rust? | Bila baru belajar, mulai dari mesin MLP saja | Fase 1 |
 | Data latih untuk transformer? | Teks berlisensi domain publik | Fase 4 |
 | Ukuran pembagian terbaik? | Bandingkan 4, 8, dan 16 dengan gas terukur | Fase 2 |
 | Apakah pendaftaran program divalidasi penuh on-chain? | Validasi batas per operasi saat disengketakan, validasi penuh di node | Fase 2 |
